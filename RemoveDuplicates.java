@@ -1,21 +1,17 @@
-package Arrays;
-import java.util.*;
+package String;
+
 public class RemoveDuplicates {
 
 	public static void main(String[] args) {
-		int arr[] = {10,20,10,30,20,40};
-		for(int i=0; i<arr.length; i++) {
-			boolean duplicate=false;
-			for(int j=0; j<i; j++) {
-				if(arr[i] == arr[j]) {
-					duplicate=true;
-					break;
-				}
-			}
-			if(duplicate==false) {
-				System.out.print(arr[i]+" ");
+		String s = "Programming";
+		String result ="";
+		for(int i=0; i<s.length(); i++) {
+			char ch=s.charAt(i);
+			if(result.indexOf(ch)==-1) {
+				result = result+ch;
 			}
 		}
+		System.out.println(result);
 
 	}
 
